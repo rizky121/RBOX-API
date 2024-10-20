@@ -1,6 +1,7 @@
 *.rbc
 capybara-*.html
 .rspec
+.vscode/
 /db/*.sqlite3
 /db/*.sqlite3-journal
 /db/*.sqlite3-[0-9]*
@@ -57,6 +58,13 @@ node_modules/
 /public/packs
 /public/packs-test
 /public/assets
+
+# Ignore auto-generated files
+.byebug_history
+.DS_Store
+*/.DS_Store
+*/*/.DS_Store
+*.dump
 
 # Ignore yarn files
 /yarn-error.log

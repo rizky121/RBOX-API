@@ -1,0 +1,11 @@
+# frozen_string_literal: true
+
+module Pagination
+  class Pagy
+    def self.paginate(collection, page, per_page)
+      pagy, records = pagy(collection.all, items: per_page)
+      # You can return pagy metadata if needed
+      { records: records, pagy: pagy }
+    end
+  end
+end

@@ -1,0 +1,24 @@
+# frozen_string_literal: true
+
+prefix: 'api'
+versions:
+  - v1
+paths:
+  # user:
+  #   attributes:
+  #     - name
+  #     - email
+  #   identifier: id   # or uuid
+  #   model_name: User
+  #   pagination: kaminari  # options: kaminari, will_paginate, pagy
+  #   representer: User
+  #   search_service:
+  # post:
+  #   attributes:
+  #     - title
+  #     - content
+  #   identifier: id   # or uuid
+  #   model_name: Post
+  #   pagination: kaminari  # options: kaminari, will_paginate, pagy
+  #   representer: Post
+  #   search_service:
