@@ -18,15 +18,13 @@ module RboxApi
 
       # Load existing configuration
       config = YAML.load_file(config_file)
-      model_name = ask('Enter the model name (e.g., user, post):').downcase
 
       # Append or update the pagination configuration
-      config['paths'][model_name] ||= {}
-      config['paths'][model_name]['pagination'] = pagination_type
+      config['pagination_type'] = pagination_type
 
       # Write back to the config file
       File.open(config_file, 'w') { |f| f.write(config.to_yaml) }
-      puts "Updated #{model_name} pagination to #{pagination_type} in #{config_file}."
+      puts "Updated pagination type to #{pagination_type} in #{config_file}."
     end
 
     def create_pagination_module

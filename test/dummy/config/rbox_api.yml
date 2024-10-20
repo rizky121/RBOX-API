@@ -1,26 +1,24 @@
-# frozen_string_literal: true
-
-prefix: 'api'
+---
+prefix: api
+pagination_type: kaminari
 versions:
-  - v1.0.0
-  - v1.0.1
-  - v1.0.2
+- v1.0.0
+- v1.0.1
+- v1.0.2
 paths:
   user:
     attributes:
-      - name
-      - email
-    identifier: id   # or uuid
+    - name
+    - email
+    identifier: id
     model_name: User
-    pagination: kaminari  # options: kaminari, will_paginate, pagy
     representer: User
     search_service:
   post:
     attributes:
-      - title
-      - content
-    identifier: id   # or uuid
+    - title
+    - content
+    identifier: id
     model_name: Post
-    pagination: kaminari  # options: kaminari, will_paginate, pagy
     representer: Post
     search_service:

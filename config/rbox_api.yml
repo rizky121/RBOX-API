@@ -3,22 +3,24 @@
 prefix: 'api'
 versions:
   - v1
+pagination:
+  plugin: kaminari # options: kaminari, will_paginate, pagy
+  default_per_page: 10
+  max_per_page: 100
 paths:
   # user:
   #   attributes:
   #     - name
   #     - email
-  #   identifier: id   # or uuid
-  #   model_name: User
-  #   pagination: kaminari  # options: kaminari, will_paginate, pagy
-  #   representer: User
+  #   identifier: id # or uuid
+  #   model_name:
+  #   representer:
   #   search_service:
   # post:
   #   attributes:
   #     - title
   #     - content
-  #   identifier: id   # or uuid
-  #   model_name: Post
-  #   pagination: kaminari  # options: kaminari, will_paginate, pagy
-  #   representer: Post
+  #   identifier: id # or uuid
+  #   model_name:
+  #   representer:
   #   search_service:
