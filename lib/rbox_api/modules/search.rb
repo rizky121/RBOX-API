@@ -8,7 +8,7 @@ module RboxAPI
       def initialize(model_info, search_params, search_advanced_params = {})
         @model_info      = model_info
         @model_name      = model_info[:model_name]
-        @model           = model_info[:class].constantize
+        @model           = model_info[:class].to_s.safe_constantize
         @search          = search_params.presence || ''
         @search_advanced = search_advanced_params.presence || {}
       end
@@ -27,6 +27,8 @@ module RboxAPI
 
       def search_by_model
         # model.generic_search(search).ransack(search_advanced).result
+        return [] if model.blank?
+
         model.ransack(search_advanced).result
       end
 

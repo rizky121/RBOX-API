@@ -8,16 +8,28 @@ versions:
 paths:
   user:
     attributes:
-    - name
-    - email
+      - 
+        column_name: name
+        data_type: String
+        required: true
+      - 
+        column_name: email
+        data_type: String
+        required: true
     identifier: id
     model_name: User
     representer: User
     search_service:
   post:
     attributes:
-    - title
-    - content
+      - 
+        column_name: title
+        data_type: String
+        required: true
+      - 
+        column_name: content
+        data_type: String
+        required: true
     identifier: id
     model_name: Post
     representer: Post

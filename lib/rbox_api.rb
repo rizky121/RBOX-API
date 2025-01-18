@@ -11,6 +11,7 @@ require 'grape-swagger-entity'
 module RboxAPI
   module Modules
     autoload :Search, 'rbox_api/modules/search'
+    autoload :StrongParameters, 'rbox_api/modules/strong_parameters'
     autoload :CrudHelper, 'rbox_api/modules/crud_helper'
     autoload :Crud, 'rbox_api/modules/crud'
   end
